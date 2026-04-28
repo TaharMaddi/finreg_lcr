@@ -1,0 +1,8 @@
+position_id,counterparty_id,asset_class,nominal_amount,currency,reporting_date
+P001,CP004,sovereign_bonds_0pct_rw,500000000,EUR,2024-01-31
+P002,CP004,sovereign_bonds_AA,200000000,EUR,2024-01-31
+P003,CP001,covered_bonds_AA,150000000,EUR,2024-01-31
+P004,CP003,corporate_bonds_BBB,100000000,EUR,2024-01-31
+P005,CP001,rmbs_AA,80000000,EUR,2024-01-31
+P006,null,cash,50000000,EUR,2024-01-31
+P007,null,central_bank_reserves,120000000,EUR,2024-01-31

@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: stg_positions
+    columns:
+      - name: position_id
+        tests:
+          - not_null
+          - unique
+      - name: asset_class
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['cash', 'central_bank_reserves', 'sovereign_bonds_0pct_rw', 'sovereign_bonds_AA', 'covered_bonds_AA', 'rmbs_AA', 'corporate_bonds_BBB']
+      - name: nominal_amount
+        tests:
+          - not_null
+
+  - name: stg_cash_flows
+    columns:
+      - name: flow_id
+        tests:
+          - not_null
+          - unique
+      - name: flow_direction
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['inflow', 'outflow']
+      - name: amount
+        tests:
+          - not_null
+
+  - name: stg_counterparties
+    columns:
+      - name: counterparty_id
+        tests:
+          - not_null
+          - unique
+      - name: type
+        tests:
+          - accepted_values:
+              values: ['bank', 'corporate', 'sovereign', 'retail']

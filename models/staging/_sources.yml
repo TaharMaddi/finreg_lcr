@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: RAW
+    tables:
+      - name: raw_positions
+      - name: raw_cash_flows
+      - name: raw_counterparties

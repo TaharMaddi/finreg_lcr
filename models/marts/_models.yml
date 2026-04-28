@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: mart_lcr_report
+    columns:
+      - name: reporting_date
+        tests:
+          - not_null
+          - unique
+      - name: total_hqla
+        tests:
+          - not_null
+      - name: net_cash_outflows
+        tests:
+          - not_null
+      - name: lcr_pct
+        tests:
+          - not_null
+      - name: is_compliant
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true]

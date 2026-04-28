@@ -1,0 +1,13 @@
+asset_class,level,haircut_pct,run_off_rate_pct,inflow_rate_pct
+cash,L1,0,null,null
+central_bank_reserves,L1,0,null,null
+sovereign_bonds_0pct_rw,L1,0,null,100
+sovereign_bonds_AA,L2A,15,null,null
+covered_bonds_AA,L2A,15,null,null
+rmbs_AA,L2B,25,null,null
+corporate_bonds_BBB,L2B,50,null,null
+retail_deposits_stable,null,null,5,null
+retail_deposits_less_stable,null,null,10,null
+wholesale_unsecured,null,null,100,null
+committed_credit_lines,null,null,10,null
+corporate_loans,null,null,null,100

@@ -1,0 +1,7 @@
+counterparty_id,name,type,rating,country
+CP001,BNP Paribas,bank,AA,FR
+CP002,Société Générale,bank,A,FR
+CP003,Apple Inc,corporate,AA+,US
+CP004,French Treasury,sovereign,AA,FR
+CP005,Retail Client Pool A,retail,null,FR
+CP006,Retail Client Pool B,retail,null,FR

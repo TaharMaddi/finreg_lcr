@@ -1,0 +1,7 @@
+flow_id,counterparty_id,flow_type,flow_direction,amount,currency,maturity_days,reporting_date
+F001,CP005,retail_deposits_stable,outflow,300000000,EUR,30,2024-01-31
+F002,CP006,retail_deposits_less_stable,outflow,150000000,EUR,30,2024-01-31
+F003,CP001,wholesale_unsecured,outflow,200000000,EUR,15,2024-01-31
+F004,CP002,committed_credit_lines,outflow,100000000,EUR,30,2024-01-31
+F005,CP003,corporate_loans,inflow,80000000,EUR,20,2024-01-31
+F006,CP004,sovereign_bonds_0pct_rw,inflow,50000000,EUR,25,2024-01-31
